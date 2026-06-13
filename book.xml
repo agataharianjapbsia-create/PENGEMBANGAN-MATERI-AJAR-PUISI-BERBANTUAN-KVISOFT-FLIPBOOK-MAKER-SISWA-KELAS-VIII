@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book version="4.3.4" title="PENGEMBANGAN MATERI AJAR PUISI BERBANTUAN KVISOFT FLIPBOOK MAKER SISWA KELAS VIII " plugins="navigationbar, keyboardnavigation, links, password, pdflinks, anchors, index, titles, search, gestures, draw, tuio, slideshow,javascript,swfaddress,print,thumbnails,bookmarks,select,musicplayers, toc, share, about, bookcase" pagewidth="566" pageheight="800" searchindex="files/search_index/en.txt" stiffskew="1" guipath="files/gui/" asulextension="xml" lang="en,jp,fr,de,ar" langpath="files/langs/" flagpath="files/flags/" pluginpath="files/plugins/" priorities="vid(20); snd(15); area(5); nav(5); txt(5); gal(30)" sndpath="files/snd/" dragspeed="0.3" password="" pwstart="0" startpage="2" thumbloadtext="Loading" zoommaxscale="2" zoomminscale="0.1" zoomsnap="0.25, 0.5, 1, 2, 4, 8" zoomstep="" slidestart="false" slidedelay="3" sliderepeat="false" toc="files/data/toc.xml" bookcase="files/data/bookcase.xml" download="" minimode="true" miniwidth="400" miniheight="300" layout="files/data/layout.xml" buttoncfg="files/data/buttoncfg.xml" about="files/data/about.xml" abc="bdgg">
+  <background>
+    <box name="" anchors="0,0,ph,pw"/>
+  </background>
+  <bookmarks/>
+  <chapter pagewidth="566" pageheight="800" bgsound="files/data/sounds.xml">
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0001.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1" turningenabled="false">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0002.swf</src>
+      </img>
+      <vid left="117" top="76" width="331" height="231" scaleX="0.975516224188791" scaleY="0.975527426160338" alpha="1" rotation="0" kar="true" caption="Video 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\Player\Normal\none.swf" gui="files/elements/none.swf" loop="true" onlywhenactive="true" stoptopreview="true" src="files/elements/Vid_1_1.mp4"/>
+    </page>
+  </chapter>
+  <chapter pagewidth="566" pageheight="800">
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0003.swf</src>
+      </img>
+      <area left="436" top="580" width="107" height="97" alpha="1" rotation="0" caption="Shape 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\shape\Action Button\None.swf" event="0" src="files/elements/Area_0_1.swf" color="16777215" borderside="20" bordercolor="16777215">
+        <action actionid="2" page="1" url="https://youtu.be/zYavwjb9F3g?si=6xCG03DWtdqcKhQl" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+      </area>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0004.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0005.swf</src>
+      </img>
+      <area left="205" top="729" width="155" height="29" alpha="1" rotation="0" caption="Shape 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\shape\Action Button\None.swf" event="0" src="files/elements/Area_2_1.swf" color="16777215" borderside="20" bordercolor="16777215">
+        <action actionid="2" page="1" url="https://www.educaplay.com/learning-resources/29516264-jenis_puisi.html" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+      </area>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0006.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0007.swf</src>
+      </img>
+      <area left="306" top="672" width="169" height="35" alpha="1" rotation="0" caption="Shape 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\shape\Action Button\None.swf" event="0" src="files/elements/Area_4_1.swf" color="16777215" borderside="20" bordercolor="16777215">
+        <action actionid="2" page="1" url="https://wordwall.net/id/resource/114701052" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+      </area>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0008.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0009.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0010.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0011.swf</src>
+      </img>
+      <area left="268" top="389" width="179" height="39" alpha="1" rotation="0" caption="Shape 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\shape\Action Button\None.swf" event="0" src="files/elements/Area_8_1.swf" color="16777215" borderside="20" bordercolor="16777215">
+        <action actionid="2" page="1" url="https://wordwall.net/id/resource/114702780" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+      </area>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0012.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0013.swf</src>
+      </img>
+    </page>
+    <page stiffskew="1">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0014.swf</src>
+      </img>
+      <area left="22" top="41" width="515" height="702" scaleX="2.56396217023395" scaleY="3.49427575908412" alpha="1" rotation="0" caption="Shape 1" srcorg="C:\Program Files\Kvisoft\Flipbook Maker Pro\elements\shape\Action Button\None.swf" event="0" src="files/elements/Area_11_1.swf" color="16777215" borderside="20" bordercolor="16777215">
+        <action actionid="2" page="1" url="https://forms.gle/4KC8kupMkTXbGKso6" fscommand="https://forms.gle/4KC8kupMkTXbGKso6" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[https://youtu.be/zYavwjb9F3g?si=6xCG03DWtdqcKhQl]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <action actionid="2" page="1" url="https://youtu.be/zYavwjb9F3g?si=6xCG03DWtdqcKhQl" wintitle="Soal" fscommand="go_https://youtu.be/zYavwjb9F3g?si=6xCG03DWtdqcKhQl" gui="files/elements/" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[https://youtu.be/zYavwjb9F3g?si=6xCG03DWtdqcKhQl]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+      </area>
+    </page>
+  </chapter>
+  <chapter pagewidth="566" pageheight="800">
+    <page stiffskew="1" turningenabled="false">
+      <img width="565" height="800" widthorg="595" heightorg="842" position="center middle" alpha="1" rotation="0" caption="" event="0" mask="" filetype="1" id="" ytparam="autoplay=0&amp;loop=0">
+        <action actionid="0" gui="" widthpop="400" heightpop="300" galxml="">
+          <wincontents>
+            <![CDATA[]]>
+          </wincontents>
+        </action>
+        <effmenter Param1="" Param2=""/>
+        <effenter value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <effleave value="" funname="" delay="0" loop="0" rollback="false" loopdelay="0" speed="0" stagger="0"/>
+        <src lang="en">files/pages/en/high/page0015.swf</src>
+      </img>
+    </page>
+  </chapter>
+</book>
